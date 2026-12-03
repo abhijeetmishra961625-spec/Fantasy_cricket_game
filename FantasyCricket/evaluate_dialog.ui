@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>EvaluateDialog</class>
+ <widget class="QDialog" name="EvaluateDialog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>520</width><height>480</height></rect></property>
+  <property name="windowTitle"><string>Evaluate Team</string></property>
+  <layout class="QVBoxLayout" name="layoutDialog">
+   <item>
+    <widget class="QLabel" name="labelTitle">
+     <property name="text"><string>Evaluate the Performance of your Fantasy Team</string></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+     <property name="styleSheet"><string notr="true">font-weight: bold;</string></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutCombos">
+     <item><widget class="QComboBox" name="comboTeam"/></item>
+     <item><widget class="QComboBox" name="comboMatch"/></item>
+    </layout>
+   </item>
+   <item><widget class="Line" name="separator"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutHeaders">
+     <item><widget class="QLabel" name="labelPlayers"><property name="text"><string>Players</string></property><property name="styleSheet"><string notr="true">font-weight: bold;</string></property></widget></item>
+     <item>
+      <layout class="QHBoxLayout" name="layoutTotal">
+       <item><widget class="QLabel" name="labelPoints"><property name="text"><string>Points</string></property><property name="styleSheet"><string notr="true">font-weight: bold;</string></property></widget></item>
+       <item><widget class="QLabel" name="labelTotal"><property name="text"><string/></property><property name="styleSheet"><string notr="true">color: #1a8a8a; font-weight: bold;</string></property></widget></item>
+       <item><spacer name="spacerTotal"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutLists">
+     <item><widget class="QListWidget" name="listPlayers"/></item>
+     <item><widget class="QListWidget" name="listPoints"/></item>
+    </layout>
+   </item>
+   <item><widget class="QPushButton" name="buttonCalculate"><property name="text"><string>Calculate Score</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
